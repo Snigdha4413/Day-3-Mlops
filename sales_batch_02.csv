@@ -1,0 +1,6 @@
+order_id,order_date,store_id,region,product_category,quantity,unit_price_inr,order_status
+ORD-1003,2026-01-03,ST-03,West,Stationery,3,150,Completed
+ORD-1025,2026-01-04,ST-02,South,Books,1,275,Completed
+ORD-1026,2026-01-14,ST-01,North,Home,2,450,Completed
+ORD-1027,2026-01-14,ST-03,West,Stationery,3,125,Completed
+ORD-1028,2026-01-15,ST-04,East,Kitchen,1,800,Completed
